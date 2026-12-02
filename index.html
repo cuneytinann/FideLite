@@ -2130,7 +2130,7 @@ footer .wrap.sig { justify-content:space-between; gap:.6rem 1.5rem }
       kurulamayacağı ve <a href="#dead">kilitli pozisyonların</a> tespiti, yaygın değil. Bunun bir
       de ölçüsü var: Miguel Ambrona'nın
       <a href="https://chasolver.org/" target="_blank" rel="noopener">CHA-Solver</a>'ı Lichess
-      açık veritabanında haksız sonuçlanmış <b>204.060</b> oyun saydı; bu motor onların
+      açık veritabanında haksız sonuçlanmış <b>204.484</b> oyun saydı; bu motor onların
       <b>%98'inden fazlasını</b> doğru karara bağlıyor. Chess.com'un
       <a href="#federations">FIDE–USCF karması</a> gibi bilinçli tercihler de var; buradaki tercih
       başka: tek kitap, tek ölçü.</p>
@@ -2168,7 +2168,7 @@ footer .wrap.sig { justify-content:space-between; gap:.6rem 1.5rem }
       mate can still be constructed once the flag has fallen, and detecting
       <a href="#dead">blocked positions</a> — is rare. And this has been measured: Miguel
       Ambrona's <a href="https://chasolver.org/" target="_blank" rel="noopener">CHA-Solver</a>
-      found <b>204,060</b> wrongly decided games in the Lichess open database, and this
+      found <b>204,484</b> wrongly decided games in the Lichess open database, and this
       engine rules <b>more than 98%</b> of them correctly. Some platforms make deliberate choices,
       such as Chess.com's <a href="#federations">blend of FIDE and USCF</a>; the choice here is a
       different one: one rulebook, one standard.</p>
@@ -3967,26 +3967,26 @@ footer .wrap.sig { justify-content:space-between; gap:.6rem 1.5rem }
     </div>
     <div class="prose fl" lang="tr">
       <p><b>FideLite'ta.</b> Kaçırma oranı ölçülüyor. CHA-Solver'ın Lichess açık veritabanında
-      süreden haksız sonuçlanmış bulduğu <b>204.060</b> oyunun <b>200.384'ünde</b> motor doğru
+      süreden haksız sonuçlanmış bulduğu <b>204.484</b> oyunun <b>200.769'unda</b> motor doğru
       hükmü veriyor. Kilitli sınıfı motorun kendi kilit taraması ayırıyor: FideLite'ınki bu
-      oyunların <b>48.135'ini</b> kilitli olarak tanıyor, filleri de kapsayan Chess LUX'unki
-      <b>52.146'sını</b>. LUX'un ayırdığı bu geniş sınıfta FideLite <b>48.483</b> oyunda doğru
-      hükmü veriyor (%92,98), Chess LUX hepsinde. Motorun
-      kaçırdığı 3.676 oyunun 3.638'inde tahtada fil var; motorun kilit taraması yalnızca şahları ve
-      piyonları kapsadığı için bu oyunlar aramaya kalıyor. Bu kaçırmalar, yaklaşık 8,22 milyar
+      oyunların <b>48.559'unu</b> kilitli olarak tanıyor, filleri de kapsayan Chess LUX'unki
+      <b>52.610'unu</b>. LUX'un ayırdığı bu geniş sınıfta FideLite <b>48.908</b> oyunda doğru
+      hükmü veriyor (%92,96), Chess LUX hepsinde. Motorun
+      kaçırdığı 3.715 oyunun 3.677'sinde tahtada fil var; motorun kilit taraması yalnızca şahları ve
+      piyonları kapsadığı için bu oyunlar aramaya kalıyor. Bu kaçırmalar, yaklaşık 8,32 milyar
       oyunluk kaydın bütününde kabaca 2,2 milyonda bir oyuna denk geliyor. Ölçüm
       <a href="#arbiter">Arbiter</a> ile yapıldı.</p>
     </div>
     <div class="prose fl" lang="en">
-      <p><b>In FideLite.</b> The miss rate is measured. Of the <b>204,060</b> games CHA-Solver
+      <p><b>In FideLite.</b> The miss rate is measured. Of the <b>204,484</b> games CHA-Solver
       found wrongly decided on time in the Lichess open database, the engine gives the right ruling
-      in <b>200,384</b>. The locked class is drawn by each engine's own lock scan: FideLite's
-      recognises <b>48,135</b> of these games as locked, and Chess LUX's, which also covers
-      bishops, <b>52,146</b>. In that wider class FideLite gives the right ruling in
-      <b>48,483</b> games (92.98%), Chess LUX in all of them. Of the 3,676 games the engine misses,
-      3,638 have a bishop on the board; the engine's lock scan covers only kings and pawns, so these
+      in <b>200,769</b>. The locked class is drawn by each engine's own lock scan: FideLite's
+      recognises <b>48,559</b> of these games as locked, and Chess LUX's, which also covers
+      bishops, <b>52,610</b>. In that wider class FideLite gives the right ruling in
+      <b>48,908</b> games (92.96%), Chess LUX in all of them. Of the 3,715 games the engine misses,
+      3,677 have a bishop on the board; the engine's lock scan covers only kings and pawns, so these
       are left to the search. The misses come to roughly one game in 2.2 million across the whole
-      record of about 8.22 billion games. The measurement was made with <a href="#arbiter">the Arbiter</a>.</p>
+      record of about 8.32 billion games. The measurement was made with <a href="#arbiter">the Arbiter</a>.</p>
     </div>
 
     <h3 id="dead" lang="tr">İkinci kol: yapıdan — kilitli pozisyonlar</h3>
@@ -6300,16 +6300,16 @@ footer .wrap.sig { justify-content:space-between; gap:.6rem 1.5rem }
     <div class="prose fl" lang="tr">
       <p><b>FideLite'ta.</b> Ölçüt Miguel Ambrona'nın
       <a href="https://chasolver.org/" target="_blank" rel="noopener">CHA-Solver</a>'ı: bu pozisyon sınıfını ilk kez sistematik olarak tarayan, <a href="https://chasolver.org/FUN22-full.pdf" target="_blank" rel="noopener">hakemli
-      bir makaleyle</a> yayımlanmış açık kaynak bir çözücü. Lichess açık veritabanında, 30 Eylül
-      2026'ya kadarki oyunlarda haksız sonuçlanmış <b>204.060</b> oyun saydı. Sınıfı motorun
-      kendisi ayırıyor: FideLite'ın kilit taraması bunların <b>48.135'ini</b> kilitli pozisyon
+      bir makaleyle</a> yayımlanmış açık kaynak bir çözücü. Lichess açık veritabanında, 31 Ekim
+      2026'ya kadarki oyunlarda haksız sonuçlanmış <b>204.484</b> oyun saydı. Sınıfı motorun
+      kendisi ayırıyor: FideLite'ın kilit taraması bunların <b>48.559'unu</b> kilitli pozisyon
       olarak tanıyor; kalan <b>155.925'i</b> aramaya ve malzeme tablosuna kalıyor.</p>
-      <p>Motor bu oyunların <b>200.384'ünü</b> doğru karara bağlıyor: tanıdığı 48.135 kilidin
-      hepsini, kalanların 152.249'unu.
-      Kaçırdığı <b>3.676</b> oyun ölçülmüş bir sayı, ispatlanmış bir sınır değil; hepsinde arama
-      sınırına takılıyor ve 3.638'inde tahtada fil var, yani kilit taramasının kapsamı dışında. CHA-Solver yarım hamle sayacını ve tekrarı hesaba katmadığı için, sayacın mattan
+      <p>Motor bu oyunların <b>200.769'unu</b> doğru karara bağlıyor: tanıdığı 48.559 kilidin
+      hepsini, kalanların 152.210'unu.
+      Kaçırdığı <b>3.715</b> oyun ölçülmüş bir sayı, ispatlanmış bir sınır değil; hepsinde arama
+      sınırına takılıyor ve 3.677'sinde tahtada fil var, yani kilit taramasının kapsamı dışında. CHA-Solver yarım hamle sayacını ve tekrarı hesaba katmadığı için, sayacın mattan
       önce dolduğu pozisyonları kazanılabilir sayıyor; bu motor beraberlik diyor. Aynı veritabanı
-      — yaklaşık 8,22 milyar oyun — bu motorla taransa, CHA-Solver'ın saymadığı yanlış sonuçlanmış
+      — yaklaşık 8,32 milyar oyun — bu motorla taransa, CHA-Solver'ın saymadığı yanlış sonuçlanmış
       başka oyunların da çıkması muhtemel. Ölçümü aynı veriyle kendin de yineleyebilirsin:
       <a href="#arbiter">Arbiter</a>.</p>
     </div>
@@ -6317,17 +6317,17 @@ footer .wrap.sig { justify-content:space-between; gap:.6rem 1.5rem }
       <p><b>In FideLite.</b> The yardstick is Miguel Ambrona’s
       <a href="https://chasolver.org/" target="_blank" rel="noopener">CHA-Solver</a>: the first to scan this class of positions systematically, an open-source solver published with a
       <a href="https://chasolver.org/FUN22-full.pdf" target="_blank" rel="noopener">peer-reviewed paper</a>.
-      Across the Lichess open database, over the games up to 30 September 2026, it counted
-      <b>204,060</b> wrongly decided games. The engine itself draws the line: FideLite's lock scan
-      recognises <b>48,135</b> of them as blocked positions, and the remaining <b>155,925</b> are
+      Across the Lichess open database, over the games up to 31 October 2026, it counted
+      <b>204,484</b> wrongly decided games. The engine itself draws the line: FideLite's lock scan
+      recognises <b>48,559</b> of them as blocked positions, and the remaining <b>155,925</b> are
       left to the search and the material table.</p>
-      <p>The engine rules <b>200,384</b> of them correctly: all 48,135 locks it recognises and
-      152,249 of the rest. The
-      <b>3,676</b> it misses are a measured number, not a proved bound: in every one of them the
-      search runs into its limit, and 3,638 have a bishop on the board, which puts them outside the
+      <p>The engine rules <b>200,769</b> of them correctly: all 48,559 locks it recognises and
+      152,210 of the rest. The
+      <b>3,715</b> it misses are a measured number, not a proved bound: in every one of them the
+      search runs into its limit, and 3,677 have a bishop on the board, which puts them outside the
       lock scan. CHA-Solver leaves out the ply counter and repetition, so it counts positions where
       the counter fills before a mate as winnable; this engine calls them drawn. A scan of the same
-      database — about 8.22 billion games — with this engine would likely turn up further wrongly
+      database — about 8.32 billion games — with this engine would likely turn up further wrongly
       decided games that CHA-Solver does not count. You can repeat the measurement with the same data:
       <a href="#arbiter">the Arbiter</a>.</p>
     </div>
@@ -9174,11 +9174,11 @@ footer .wrap.sig { justify-content:space-between; gap:.6rem 1.5rem }
       bir ölü pozisyon araması yapılıyor. Bunlara
       <b>Chess960</b> de ekleniyor: başlangıç pozisyonu resmî numarasından (0–959) kuruluyor; bu oyunda rok,
       şahı kendi kalesinin üstüne sürerek yapılıyor.</p>
-      <p>Sonuç ölçülebilir. CHA-Solver'ın süreden yanlış sonuçlandığını bulduğu 204.060 oyunun
-      204.058'inde doğru hükmü veriyor: <b>%99,999</b>. FideLite'ın
-      <a href="#dead">kaçırdığı 3.676 oyunun</a> 2'si dışında hepsini yakalıyor: 3.663'ünü kilit
-      taramasıyla, 11'ini aramayla. Kilit taraması 52.146 oyunu kilitli olarak tanıyor —
-      FideLite'ınkinden 4.011 fazla — ve bu sınıfta kapsama %92,98'den %100'e çıkıyor. Kalan 2 oyun
+      <p>Sonuç ölçülebilir. CHA-Solver'ın süreden yanlış sonuçlandığını bulduğu 204.484 oyunun
+      204.482'sinde doğru hükmü veriyor: <b>%99,999</b>. FideLite'ın
+      <a href="#dead">kaçırdığı 3.715 oyunun</a> 2'si dışında hepsini yakalıyor: 3.702'sini kilit
+      taramasıyla, 11'ini aramayla. Kilit taraması 52.610 oyunu kilitli olarak tanıyor —
+      FideLite'ınkinden 4.051 fazla — ve bu sınıfta kapsama %92,96'dan %100'e çıkıyor. Kalan 2 oyun
       yanlış hüküm değil, kanıtlanamamış beraberlik: kanıt bulunamayınca, FideLite'ta olduğu gibi,
       tedbiren galibiyet veriliyor. Depoda ayrıca motoru tek başına sınamak için bir kıyaslama sayfası
       ve CHA-Solver verileri de bulunuyor.</p>
@@ -9234,11 +9234,11 @@ footer .wrap.sig { justify-content:space-between; gap:.6rem 1.5rem }
       runs for both sides.
       <b>Chess960</b> comes on top: the starting position is set up from its official number (0–959),
       and castling is done by moving the king onto its own rook.</p>
-      <p>The result is measurable. Of the 204,060 games CHA-Solver found wrongly decided on time,
-      it gives the correct verdict in 204,058: <b>99.999%</b>. It closes all but
-      2 of <a href="#dead">the 3,676 games FideLite misses</a>: 3,663 with its lock scan, 11 with
-      the search. Its lock scan recognises 52,146 games as locked — 4,011 more than FideLite's —
-      and in that class coverage rises from 92.98% to 100%. The remaining 2 are not
+      <p>The result is measurable. Of the 204,484 games CHA-Solver found wrongly decided on time,
+      it gives the correct verdict in 204,482: <b>99.999%</b>. It closes all but
+      2 of <a href="#dead">the 3,715 games FideLite misses</a>: 3,702 with its lock scan, 11 with
+      the search. Its lock scan recognises 52,610 games as locked — 4,051 more than FideLite's —
+      and in that class coverage rises from 92.96% to 100%. The remaining 2 are not
       wrong verdicts but undetected draws: with no proof found, the win is awarded as a precaution,
       as in FideLite. The repository
       also contains a benchmark page for testing the engine on its own, and the CHA-Solver
@@ -9357,8 +9357,11 @@ footer .wrap.sig { justify-content:space-between; gap:.6rem 1.5rem }
 <tr><td><b>Beşli tekrar</b></td><td>Kendiliğinden</td><td>Kendiliğinden</td><td><span class="none">—</span><span class="sub">üçlüde biter</span></td></tr>
 <tr><td><b>75 hamle</b></td><td>Kendiliğinden</td><td><span class="none">—</span><span class="sub">50'de biter</span></td><td><span class="none">—</span><span class="sub">50'de biter</span></td></tr>
 <tr><td><b>Ölü pozisyon</b></td><td>Materyal ve kilitli<span class="sub">kod DP</span></td><td>Yalnızca materyal<span class="sub">kod IM</span></td><td>Yalnızca materyal, ama USCF'ye yakın<span class="sub">kod IM</span></td></tr>
-<tr><td><b>Süre bitiminde</b></td><td>Kapsamlı 6.9 araması<span class="sub">yardımlı mat</span></td><td>6.9, ama yalnızca materyal</td><td>Yalnızca rakibin taşları sayılıyor</td></tr>
-<tr><td><b>Terkte</b></td><td>Kapsamlı 6.9 araması<span class="sub">yardımlı mat</span></td><td>6.9, ama yalnızca materyal</td><td>Her zaman kayıp</td></tr>
+<tr><td><b>Süre bitiminde</b></td><td>Kapsamlı 6.9 araması<span class="sub">yardımlı mat</span></td><td>6.9: materyal ve yarım hamle ileri<span class="sub">her hamle mat, pat ya da yetersiz materyal</span></td><td>Yalnızca rakibin taşları sayılıyor</td></tr>
+<tr><td><b>Terkte</b></td><td>Kapsamlı 6.9 araması<span class="sub">yardımlı mat</span></td><td>6.9: materyal ve yarım hamle ileri</td><td>Her zaman kayıp</td></tr>
+<tr><td><b>Teklif açıkken süre bitimi</b></td><td>Teklif sayılmıyor<span class="sub">kayıp ya da 6.9</span></td><td>Beraberlik<span class="sub">teklif kabul sayılıyor</span></td><td>Teklif sayılmıyor</td></tr>
+<tr><td><b>Kaybedemeyen ½'ye basınca</b></td><td>Yalnızca teklif<span class="sub">terk beraberlik getirir</span></td><td>Beraberlik<span class="sub">kod RM</span></td><td>Yalnızca teklif</td></tr>
+<tr><td><b>Beraberlik teklifi</b></td><td>Her hamleyle</td><td>Beyazın ilk hamlesi hariç<span class="sub">aynı oyuncu 20 yarım hamlede bir</span></td><td>Her hamleyle</td></tr>
 <tr><td><b>Tekrarda geçerken alma</b></td><td>Geçerli</td><td>Geçerli</td><td>Ham-geçerli</td></tr>
 </tbody>
 </table></div>
@@ -9370,8 +9373,11 @@ footer .wrap.sig { justify-content:space-between; gap:.6rem 1.5rem }
 <tr><td><b>Fivefold repetition</b></td><td>Automatic</td><td>Automatic</td><td><span class="none">—</span><span class="sub">ends at threefold</span></td></tr>
 <tr><td><b>75 moves</b></td><td>Automatic</td><td><span class="none">—</span><span class="sub">ends at 50</span></td><td><span class="none">—</span><span class="sub">ends at 50</span></td></tr>
 <tr><td><b>Dead position</b></td><td>Material and blocked<span class="sub">code DP</span></td><td>Material only<span class="sub">code IM</span></td><td>Material only, but close to USCF<span class="sub">code IM</span></td></tr>
-<tr><td><b>On flag fall</b></td><td>The full 6.9 search<span class="sub">helpmate</span></td><td>6.9, but material only</td><td>Only the opponent's pieces are counted</td></tr>
-<tr><td><b>On resignation</b></td><td>The full 6.9 search<span class="sub">helpmate</span></td><td>6.9, but material only</td><td>Always a loss</td></tr>
+<tr><td><b>On flag fall</b></td><td>The full 6.9 search<span class="sub">helpmate</span></td><td>6.9: material and one half-move ahead<span class="sub">every move mates, stalemates or leaves no mating material</span></td><td>Only the opponent's pieces are counted</td></tr>
+<tr><td><b>On resignation</b></td><td>The full 6.9 search<span class="sub">helpmate</span></td><td>6.9: material and one half-move ahead</td><td>Always a loss</td></tr>
+<tr><td><b>Flag fall with an offer standing</b></td><td>The offer does not count<span class="sub">loss, or 6.9</span></td><td>Draw<span class="sub">the offer counts as accepted</span></td><td>The offer does not count</td></tr>
+<tr><td><b>½ from a player who cannot lose</b></td><td>Only an offer<span class="sub">resigning gives the draw</span></td><td>Draw<span class="sub">code RM</span></td><td>Only an offer</td></tr>
+<tr><td><b>Draw offers</b></td><td>With any move</td><td>Not with White's first move<span class="sub">the same player once every 20 plies</span></td><td>With any move</td></tr>
 <tr><td><b>En passant in repetition</b></td><td>Legal</td><td>Legal</td><td>Pseudo-legal</td></tr>
 </tbody>
 </table></div>
@@ -12074,28 +12080,12 @@ slider  :           P+P*4%x &amp; S()</pre>
       — <b>every position it calls dead really is dead</b> — rests directly on that bound.</p>
     </div>
     <div class="note" lang="tr">
-      <p><b>Güvenliği ölçüldü.</b> Kilitli yarı tek yönlü çalışıyor: emin olmadığı bir pozisyona
-      ölü demiyor, çünkü yanlış ilan edilmiş bir beraberlik geri alınamaz. CHA-Solver kaydında
-      hükmü kilitli taramadan gelen <b>48.135</b> şah-piyon pozisyonu var. Bunların her birinden
-      erişilebilen bütün pozisyonlar, motorun kendi fonksiyonlarını hiç kullanmayan bağımsız bir
-      aramayla tarandı: almalar ve geçerken alma dahil, toplam 46,6 milyon pozisyon. Hiçbirinde
-      terfi ya da mat mümkün değil; bir alma bile mümkün değil: hiçbir şah rakip bir piyonu,
-      hiçbir piyon da başka bir piyonu alamıyor. Kilitli taramanın ölü dediği her pozisyon
-      gerçekten ölü.</p>
       <p><b>Maliyeti.</b> <code>V</code> tek başına 405 bayt — motorun yaklaşık %27'si;
       kural kitabının en pahalı maddesi bu. Kilitli yarı yalnızca piyonları ve şahları kapsıyor;
       oysa tahtada fil de bulunan, tamamen ölü kilitli pozisyonlar da var. Bunların neden dahil
       edilmediği <a href="#bishops">Ayrıntılı teknik sekmesinde</a> anlatılıyor.</p>
     </div>
     <div class="note" lang="en">
-      <p><b>Soundness, measured.</b> The blocked half works in one direction only: it does not call
-      a position dead unless it is sure, because a wrongly declared draw cannot be taken back. From each of
-      the <b>48,135</b> king-and-pawn positions in the CHA-Solver record whose verdict comes from
-      the blocked scan, every reachable position was scanned by an independent search that uses
-      none of the engine's own functions — captures and en passant included, 46.6 million
-      positions in all. Not one of them allows a promotion or a mate, nor even a capture: no king
-      can take an enemy pawn, and no pawn can take another. Every position the scan calls dead is
-      dead.</p>
       <p><b>What it costs.</b> <code>V</code> alone is 405 bytes — about 27% of the
       engine; it is the most expensive article of the rulebook. The blocked half covers pawns and
       kings only; there are also completely dead, blocked positions with bishops on the board. Why they are
@@ -12498,10 +12488,10 @@ slider  :           P+P*4%x &amp; S()</pre>
       milisaniye tutuyor, en ağırı 56 milisaniye sürüyor. Kayıttaki pozisyonların çoğu tek düğümde
       kapanıyor. Aynı kayıtta <code>engine_4x</code> yaklaşık 6 kat hızlı — medyanı saatin 0,1
       milisaniyelik adımının altında, en kötü durumda 6,9 milisaniye. Kapsam da bu sınırlarla
-      uyumlu: 30 Eylül 2026'ya uzayan kayıtta 204.060 pozisyonun <b>200.384</b>'ünde beraberlik
+      uyumlu: 31 Ekim 2026'ya uzayan kayıtta 204.484 pozisyonun <b>200.769</b>'unda beraberlik
       bu sınırlar içinde ispatlanıyor.
-      Kanıtsız kalan 3.676 pozisyonun hepsinde arama derinlik sınırına dayanıyor, bütçe hiçbirinde
-      tükenmiyor; 3.638'inde tahtada fil var, yani <a href="#lscan">kilitli taramanın</a> kapsamı
+      Kanıtsız kalan 3.715 pozisyonun hepsinde arama derinlik sınırına dayanıyor, bütçe hiçbirinde
+      tükenmiyor; 3.677'sinde tahtada fil var, yani <a href="#lscan">kilitli taramanın</a> kapsamı
       dışında. Bu, kaydın bütününde kabaca 2,2 milyon oyunda bire denk geliyor. Yani bayrak düşmesinde ve terkte karşılaşılan durumların <b>%99,9'undan
       fazlasında</b> bu sınırlar yetiyor ve hüküm milisaniyeler içinde geliyor.</p>
       <p>Tavana dayanan örnekler ise seyrek. <a href="#forced">Kurallar sekmesindeki</a> iki atlı
@@ -12538,10 +12528,10 @@ slider  :           P+P*4%x &amp; S()</pre>
       0.7 milliseconds, and the heaviest takes 56. Most positions of the record close in a single
       node. On the same record <code>engine_4x</code> is about 6 times faster — its median below the
       clock's 0.1-millisecond step, 6.9 milliseconds at worst. The coverage agrees with these
-      limits: on the record extended to 30 September 2026 the draw is proved within them in
-      <b>200,384</b> of the 204,060 positions. In all of
-      the 3,676 left unproved the search runs into the depth limit, and the budget runs out in none;
-      3,638 of them have a bishop on the board, which puts them outside <a href="#lscan">the blocked
+      limits: on the record extended to 31 October 2026 the draw is proved within them in
+      <b>200,769</b> of the 204,484 positions. In all of
+      the 3,715 left unproved the search runs into the depth limit, and the budget runs out in none;
+      3,677 of them have a bishop on the board, which puts them outside <a href="#lscan">the blocked
       scan</a>. That comes to roughly one game in 2.2 million across the whole record. So in <b>more than 99.9%</b> of the positions that arise at a flag fall or a
       resignation these limits are enough, and the verdict arrives within milliseconds.</p>
       <p>The positions that do reach the ceiling are rare. In the two-knight position from
@@ -13523,7 +13513,7 @@ slider  :           P+P*4%x &amp; S()</pre>
       FEN'leri satır satır yapıştır (istersen başına CHA-Solver etiketiyle) ya da CSV ve TXT
       dosyalarını sayfaya bırak; <code>Ctrl+Enter</code> karara bağlar.</p>
       <p>Veri sitede barındırılmıyor; ölçüm kümesi repoda:
-      <a href="https://github.com/cuneytinann/FideLite/raw/main/arbiter/chasolver-data-until-10-2026.csv" target="_blank" rel="noopener">chasolver-data-until-10-2026.csv · 30 MB</a>.
+      <a href="https://github.com/cuneytinann/FideLite/raw/main/arbiter/chasolver-unfair-games-data-until-2026-10-31.csv" target="_blank" rel="noopener">chasolver-unfair-games-data-until-2026-10-31.csv · 24 MB</a>.
       CHA-Solver'ın Lichess açık veritabanında haksız sonuçlandığını bulduğu oyunlar, her oyun
       için son pozisyonun FEN'iyle bir satır. Sayfa bu dosyayı tanıyor ve her satırını
       kendiliğinden berabere işaretliyor.</p>
@@ -13537,7 +13527,7 @@ slider  :           P+P*4%x &amp; S()</pre>
       FENs one per line (with a CHA-Solver label in front if you like) or drop CSV and TXT files
       onto the page; <code>Ctrl+Enter</code> judges.</p>
       <p>The data is not hosted on the site; the measurement set is in the repository:
-      <a href="https://github.com/cuneytinann/FideLite/raw/main/arbiter/chasolver-data-until-10-2026.csv" target="_blank" rel="noopener">chasolver-data-until-10-2026.csv · 30 MB</a>.
+      <a href="https://github.com/cuneytinann/FideLite/raw/main/arbiter/chasolver-unfair-games-data-until-2026-10-31.csv" target="_blank" rel="noopener">chasolver-unfair-games-data-until-2026-10-31.csv · 24 MB</a>.
       These are the games CHA-Solver found wrongly decided in the Lichess open database, one row
       per game with the FEN of its final position. The page recognises the file and marks every
       row a draw on its own.</p>
@@ -13854,10 +13844,10 @@ slider  :           P+P*4%x &amp; S()</pre>
       <p>Üçü de aynı hükmü veriyor: <b>197.464</b> beraberlik kanıtlanıyor, 3.596 pozisyon yarım
       hamle tavanında kanıtsız kalıyor, bütçe hiçbirinde tükenmiyor, hiçbir YANLIŞ TM yok. İki 0x88
       motorunda kanıtlar da aynı dağılıyor: 8.139'u malzemeden, 47.047'si kilitten, 141.814'ü
-      aramadan, 464'ü kökte bitmiş oyundan. Kayıt 30 Eylül 2026'ya uzayınca (204.060 pozisyon)
-      <code>engine_4x</code> 200.384 beraberlik kanıtlıyor; 3.676 pozisyon yine yarım hamle
-      tavanında kalıyor, bütçe yine hiçbirinde tükenmiyor; kanıtlar 8.139 malzemeden, 48.135
-      kilitten, 143.646 aramadan, 464 kökten. <code>engine_4x</code> <code>engine.js</code>'ten
+      aramadan, 464'ü kökte bitmiş oyundan. Kayıt 31 Ekim 2026'ya uzayınca (204.484 pozisyon)
+      <code>engine_4x</code> 200.769 beraberlik kanıtlıyor; 3.715 pozisyon yine yarım hamle
+      tavanında kalıyor, bütçe yine hiçbirinde tükenmiyor; kanıtlar 8.139 malzemeden, 48.559
+      kilitten, 143.607 aramadan, 464 kökten. <code>engine_4x</code> <code>engine.js</code>'ten
       <b>yaklaşık 6 kat</b>, harf tahtasından <b>3,6 kat</b> hızlı. Süreler tarayıcının 0,1
       milisaniyelik saat adımıyla ölçülüyor; medyan ve %99 bu yüzden kaba, karşılaştırma toplam
       süreden yapılıyor.</p>
@@ -13882,10 +13872,10 @@ slider  :           P+P*4%x &amp; S()</pre>
       <p>All three return the same verdict: <b>197,464</b> draws proved, 3,596 positions left
       unproved at the ply ceiling, the budget exhausted in none, no false TM. In the two 0x88 engines
       the certificates split the same way too: 8,139 by material, 47,047 by the lock, 141,814 by the
-      search, 464 by a game already over at the root. With the record extended to 30 September
-      2026 (204,060 positions) <code>engine_4x</code> proves 200,384 draws; 3,676 positions again stay
+      search, 464 by a game already over at the root. With the record extended to 31 October
+      2026 (204,484 positions) <code>engine_4x</code> proves 200,769 draws; 3,715 positions again stay
       at the ply ceiling, and again the budget runs out in none; the certificates are 8,139 by
-      material, 48,135 by the lock, 143,646 by the search, 464 at the root. <code>engine_4x</code> is <b>about 6
+      material, 48,559 by the lock, 143,607 by the search, 464 at the root. <code>engine_4x</code> is <b>about 6
       times</b> faster than <code>engine.js</code> and <b>3.6 times</b> faster than the letter
       board. Times are taken with the browser's 0.1-millisecond clock step, so the median and the
       99th percentile are coarse; the comparison rests on the totals.</p>
@@ -14709,7 +14699,7 @@ prompt_string     ~'rbn'[U](K[4])?K[4]:'q'</pre>
       vezirde sekiz komşu. Sabit adam ya rakip şahın alamayacağı kalıcı tıkalı bir piyon ya da başka bir
       kutulu taş. Kutulu taş önündeki piyonu da durduruyor; rakip şah ya da bir fil ona ulaşabiliyorsa
       “düşmüş” sayılıyor ve duvar olmaktan çıkıyor; bir piyon alabiliyorsa hiç sertifika çıkmıyor.
-      Standart satrançta neredeyse hiç görülmüyor — kayıttaki 204.060 oyunun yalnızca birinde var:</p>
+      Standart satrançta neredeyse hiç görülmüyor — kayıttaki 204.484 oyunun yalnızca birinde var:</p>
     </div>
     <div class="prose" lang="en">
       <p><b>Today's detector.</b> The wall may move: a pawn may advance along its file, as long as no path
@@ -14737,7 +14727,7 @@ prompt_string     ~'rbn'[U](K[4])?K[4]:'q'</pre>
       permanently blocked pawn the enemy king cannot take, or another boxed piece. A boxed piece also stops
       the pawn in front of it; if the enemy king or a bishop can reach it, it counts as “fallen” and stops
       being a wall; if a pawn can take it, there is no certificate at all. In standard chess it hardly ever
-      happens — in the record's 204,060 games there is exactly one:</p>
+      happens — in the record's 204,484 games there is exactly one:</p>
     </div>
     <pre class="snip">1n6/2Bp4/p1pPp1k1/PpP1Pp1p/1P3P1P/2K5/8/8 w - - 7 53</pre>
     <div class="prose" lang="tr">
@@ -14749,7 +14739,7 @@ prompt_string     ~'rbn'[U](K[4])?K[4]:'q'</pre>
       <p><code>engine.js</code>'e eklenseydi kaç bayt tutardı? LUX'un kutulu taş kodunu
       <code>engine.js</code>'in yazımına — sabit nokta yerine 600 tur, kısa devre yerine <code>|</code> —
       taşıyınca <code>V</code> 738'den 907'ye çıkıyor: <b>169 bayt</b>; motor 2.029 bayt, bugünkünden 502
-      bayt uzun. Bu ara sürüm hiç yayımlanmadı. LUX'un dedektörüyle yan yana çalıştırıldı: <a href="#arbiter">Arbiter</a>'in veri dosyasındaki 204.060 pozisyonun her birinde, iki taraf için de aynı hükmü veriyor.</p>
+      bayt uzun.</p>
       <p><b>Üçüncü katman: çıkabilen şah.</b> Dedektör bir şah için bütün çözümlemeye girmeden önce o şahın
       hiçbir piyonun tutmadığı ya da tehdit etmediği bir kareye adım atıp atamayacağını soruyor; atabiliyorsa
       o şahın durumu hemen kapanıyor. Hükmü değiştirmiyor, yalnız hızlandırıyor. Aramadaki
@@ -14766,7 +14756,7 @@ prompt_string     ~'rbn'[U](K[4])?K[4]:'q'</pre>
       <p>How many bytes would it cost in <code>engine.js</code>? Carrying LUX's boxed-piece code over to
       <code>engine.js</code>'s spelling — 600 rounds instead of a fixed point, <code>|</code> instead of a
       short circuit — takes <code>V</code> from 738 to 907: <b>169 bytes</b>; the engine would be 2,029 bytes,
-      502 more than today. This intermediate build was never published. It was run side by side with LUX's detector: on every one of the 204,060 positions in <a href="#arbiter">the Arbiter</a>'s data file it gives the same verdict, for both sides.</p>
+      502 more than today.</p>
       <p><b>The third layer: a king that can step out.</b> Before the detector runs its full analysis for a
       king, it asks whether that king can simply step to a square no pawn holds or attacks; if it can, that
       king's case is settled at once. It changes no verdict, it only saves time. Like the
@@ -16504,8 +16494,8 @@ signed  b=[...`24135142${(10n**40n+1n)*66666666n}24135142`].map((u,i)=&gt;i&gt;3
       <p>Kilitli pozisyon taraması — bugün <a href="#lscan"><code>V</code>'nin kilitli yarısı</a>,
       önceki nesilde <code>l</code> — yalnızca piyonları ve şahları kapsıyor. Tahtada fil de bulunan
       tamamen ölü, kilitli pozisyonlar var ve bunlar bu kapsamın dışında kalıyor. Bu boşluk
-      ölçüldü: CHA-Solver'ın 204.060 oyunluk listesinde — hepsi yapı gereği beraberlik —
-      motorun kanıtlayamadığı 3.676 pozisyonun 3.638'inde fil var. Hepsinde arama derinlik
+      ölçüldü: CHA-Solver'ın 204.484 oyunluk listesinde — hepsi yapı gereği beraberlik —
+      motorun kanıtlayamadığı 3.715 pozisyonun 3.677'sinde fil var. Hepsinde arama derinlik
       sınırına dayanıyor; bütçe hiçbirinde tükenmiyor. O boşluğu kapatacak bir genişletme önceki
       nesilde tasarlandı ve ölçüldü: 782 bayt daha tutuyordu, yani bayt başına getiri yirmi dört
       kat düşüyordu. Hızı da düşürüyordu. Asıl engel ise güvence: fil soruya üçüncü bir bilinmeyen
@@ -16518,7 +16508,7 @@ signed  b=[...`24135142${(10n**40n+1n)*66666666n}24135142`].map((u,i)=&gt;i&gt;3
       <p>The blocked-position scan — today <a href="#lscan"><code>V</code>'s blocked half</a>, in the
       previous generation <code>l</code> — covers only pawns and kings. There are fully dead, blocked
       positions with bishops on the board, and they fall outside that scope. The gap has been measured:
-      in CHA-Solver's list of 204,060 games — every one a draw by construction — 3,638 of the 3,676
+      in CHA-Solver's list of 204,484 games — every one a draw by construction — 3,677 of the 3,715
       the engine cannot prove have a bishop on the board. In all of them the search runs into the
       depth limit; the budget runs out in none. An extension to close the gap was designed and
       measured in the previous generation: it took 782 bytes more, so the return per byte fell by a
@@ -18766,7 +18756,7 @@ z = ($=[I=t], N=2e3, H(9)) ? F+'M' : 'WB'[t/8]+F</pre></div>
 <tr><td><code class="vn">light</code></td><td><code>L1_light</code>, <code>L2_light</code>, <code>L3_light</code></td><td>quirks</td><td>4–12 / 1 — aynıları ve kapanmamış <code>table</code>, <code>button</code> ya da <code>style</code>; <code>L3_light</code>'ta ayrıca gövdedeki <code>&lt;style&gt;</code> için yer, seçici ve birimsiz uzunluk hataları</td><td>yok</td><td>modern</td></tr>
 <tr><td><code>builds/</code>, paketlenmiş</td><td><code>L3_packed</code></td><td>quirks</td><td>253 / 8 — ikisi dışında hepsi paket dizgisindeki kontrol karakterleri</td><td>yok</td><td><code>with</code>, <code>eval</code>, <code>document.write</code></td></tr>
 <tr><td><code>builds/special/</code>, standart</td><td><code>Lichess-equivalent</code>, <code>Chesscom-equivalent</code>, <code>L2_base</code>, <code>L2_string_base</code>, <code>L1_1250elo</code>, <code>L2_aybars_2500</code>, <code>LUX</code></td><td>standart</td><td>0 / 0</td><td>yok</td><td>modern</td></tr>
-<tr><td><code>builds/special/</code>, paketlenmiş</td><td><code>Lichess-eqv_min</code>, <code>Chesscom-eqv_min</code>, <code>DOM_911</code>, <code>DOM_minimum</code></td><td>quirks</td><td>89–175 / 4–9 — neredeyse tamamı paket dizgisindeki kontrol karakterleri</td><td><code>DOM_911</code>'te statik <code>&lt;center&gt;</code>; ürettiği hücrelerde <code>&lt;center&gt;</code>, <code>bgcolor</code>, <code>width</code>, <code>height</code></td><td><code>with</code>, <code>eval</code></td></tr>
+<tr><td><code>builds/special/</code>, paketlenmiş</td><td><code>Lichess-eqv_min</code>, <code>Chesscom-eqv_min</code>, <code>DOM_911</code>, <code>DOM_minimum</code></td><td>quirks</td><td>108–178 / 4–12 — neredeyse tamamı paket dizgisindeki kontrol karakterleri</td><td><code>DOM_911</code>'te statik <code>&lt;center&gt;</code>; ürettiği hücrelerde <code>&lt;center&gt;</code>, <code>bgcolor</code>, <code>width</code>, <code>height</code></td><td><code>with</code>, <code>eval</code></td></tr>
 <tr><td>Toledo</td><td><code>Toledos-ES6-optimized</code></td><td>quirks</td><td>8 / 1 — <code>&lt;center&gt;</code>, birimsiz CSS değerleri, ikinci <code>&lt;body&gt;</code></td><td><code>&lt;center&gt;</code>, <code>bgcolor</code>; ürettiği tabloda <code>cellspacing</code></td><td><code>document.write</code>, dizgiyle <code>setTimeout</code></td></tr>
 <tr><td>Toledo'nun rakibi</td><td><code>ToledosOpponentbyMe</code></td><td>quirks</td><td>10 / 3 — <code>&lt;center&gt;</code>, <code>bgcolor</code>, <code>cellspacing</code>, gövdedeki <code>&lt;style&gt;</code>, kapanmamış ögeler</td><td><code>&lt;center&gt;</code>, <code>bgcolor</code>, <code>cellspacing</code>; ürettiği hücrelerde <code>width</code></td><td><code>.bgColor</code></td></tr>
 </tbody>
@@ -18779,7 +18769,7 @@ z = ($=[I=t], N=2e3, H(9)) ? F+'M' : 'WB'[t/8]+F</pre></div>
 <tr><td><code class="vn">light</code></td><td><code>L1_light</code>, <code>L2_light</code>, <code>L3_light</code></td><td>quirks</td><td>4–12 / 1 — the same, plus an unclosed <code>table</code>, <code>button</code> or <code>style</code>; in <code>L3_light</code> also placement, selector and unitless-length errors for the <code>&lt;style&gt;</code> in the body</td><td>none</td><td>modern</td></tr>
 <tr><td><code>builds/</code>, packed</td><td><code>L3_packed</code></td><td>quirks</td><td>253 / 8 — all but two of them control characters in the packed string</td><td>none</td><td><code>with</code>, <code>eval</code>, <code>document.write</code></td></tr>
 <tr><td><code>builds/special/</code>, standards</td><td><code>Lichess-equivalent</code>, <code>Chesscom-equivalent</code>, <code>L2_base</code>, <code>L2_string_base</code>, <code>L1_1250elo</code>, <code>L2_aybars_2500</code>, <code>LUX</code></td><td>standards</td><td>0 / 0</td><td>none</td><td>modern</td></tr>
-<tr><td><code>builds/special/</code>, packed</td><td><code>Lichess-eqv_min</code>, <code>Chesscom-eqv_min</code>, <code>DOM_911</code>, <code>DOM_minimum</code></td><td>quirks</td><td>89–175 / 4–9 — almost all of them control characters in the packed string</td><td>a static <code>&lt;center&gt;</code> in <code>DOM_911</code>; in the cells it writes: <code>&lt;center&gt;</code>, <code>bgcolor</code>, <code>width</code>, <code>height</code></td><td><code>with</code>, <code>eval</code></td></tr>
+<tr><td><code>builds/special/</code>, packed</td><td><code>Lichess-eqv_min</code>, <code>Chesscom-eqv_min</code>, <code>DOM_911</code>, <code>DOM_minimum</code></td><td>quirks</td><td>108–178 / 4–12 — almost all of them control characters in the packed string</td><td>a static <code>&lt;center&gt;</code> in <code>DOM_911</code>; in the cells it writes: <code>&lt;center&gt;</code>, <code>bgcolor</code>, <code>width</code>, <code>height</code></td><td><code>with</code>, <code>eval</code></td></tr>
 <tr><td>Toledo</td><td><code>Toledos-ES6-optimized</code></td><td>quirks</td><td>8 / 1 — <code>&lt;center&gt;</code>, unitless CSS values, a second <code>&lt;body&gt;</code></td><td><code>&lt;center&gt;</code>, <code>bgcolor</code>; <code>cellspacing</code> in the table it writes</td><td><code>document.write</code>, <code>setTimeout</code> with a string</td></tr>
 <tr><td>Toledo's opponent</td><td><code>ToledosOpponentbyMe</code></td><td>quirks</td><td>10 / 3 — <code>&lt;center&gt;</code>, <code>bgcolor</code>, <code>cellspacing</code>, a <code>&lt;style&gt;</code> in the body, unclosed elements</td><td><code>&lt;center&gt;</code>, <code>bgcolor</code>, <code>cellspacing</code>; <code>width</code> on the cells it writes</td><td><code>.bgColor</code></td></tr>
 </tbody>
